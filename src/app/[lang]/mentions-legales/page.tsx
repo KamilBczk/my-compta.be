@@ -71,10 +71,10 @@ export default async function LegalNoticePage({ params }: LegalNoticeProps) {
                 <p>
                   <strong>{dictionary.legal.company.phone}:</strong>{" "}
                   <a
-                    href="tel:+3228968911"
+                    href="tel:+3223183402"
                     className="text-[#025EAC] hover:underline"
                   >
-                    +32 2 896 89 11
+                    +32 2 318 34 02
                   </a>
                 </p>
               </div>

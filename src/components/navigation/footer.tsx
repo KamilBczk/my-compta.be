@@ -47,7 +47,7 @@ export default function Footer({ lang, dictionary }: FooterProps) {
       },
       {
         label: dictionary.footer.contact.phone,
-        href: "tel:+3202318340",
+        href: "tel:+3223183402",
         target: null,
       },
     ],

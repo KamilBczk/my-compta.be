@@ -100,7 +100,7 @@ src/components/
 - **Static assets**: Located in `src/assets/` directory
 - **Utilities**: Helper functions in `src/utils/` for translations, metadata, images, and office data
 - **Contact info**: Phone numbers vary by usage:
-  - Main contact (footer, contact page, metadata): +32 02 31 83 402
+  - Main contact (footer, contact page, metadata): +32 2 318 34 02
   - WhatsApp floating button: +32 496 80 47 52 (kept as original for WhatsApp)
 
 ### Environment Variables

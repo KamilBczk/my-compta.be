@@ -9,6 +9,22 @@ interface MetadataParams {
   office?: Office;
 }
 
+const PAGE_PATHS: Record<string, string | undefined> = {
+  home: "",
+  myCompta: "/my-compta",
+  contact: "/contact",
+};
+
+const SERVICE_PATHS: Record<
+  NonNullable<MetadataParams["service"]>,
+  string
+> = {
+  accounting: "/service/accounting",
+  businessSetup: "/service/business-setup",
+  taxation: "/service/taxation",
+  consulting: "/service/consulting",
+};
+
 export async function generateMetadata({
   lang,
   page = "default",
@@ -49,13 +65,20 @@ export async function generateMetadata({
   }
 
   const baseUrl = "https://my-compta.be";
-  let canonical;
-  
+  // Chemin de la page sans la langue. Reste undefined pour les métadonnées par
+  // défaut du layout, afin que les pages qui en héritent (mentions légales...)
+  // ne se déclarent pas comme des copies de l'accueil.
+  let path: string | undefined;
+
   if (office) {
-    canonical = `${baseUrl}/${lang}/office/${office.slug}`;
+    path = `/office/${office.slug}`;
+  } else if (service) {
+    path = SERVICE_PATHS[service];
   } else {
-    canonical = `${baseUrl}/${lang}${page === "home" ? "" : `/${page === "default" ? "" : page}`}`;
+    path = PAGE_PATHS[page];
   }
+
+  const url = `${baseUrl}/${lang}${path ?? ""}`;
 
   return {
     title,
@@ -65,17 +88,20 @@ export async function generateMetadata({
     creator: "My Compta",
     publisher: "My Compta",
     metadataBase: new URL(baseUrl),
-    alternates: {
-      canonical,
-      languages: {
-        fr: `${baseUrl}/fr${page === "home" ? "" : `/${page === "default" ? "" : page}`}`,
-        en: `${baseUrl}/en${page === "home" ? "" : `/${page === "default" ? "" : page}`}`,
-      },
-    },
+    alternates:
+      path === undefined
+        ? undefined
+        : {
+            canonical: url,
+            languages: {
+              fr: `${baseUrl}/fr${path}`,
+              en: `${baseUrl}/en${path}`,
+            },
+          },
     openGraph: {
       type: "website",
       locale: lang === "fr" ? "fr_BE" : "en_US",
-      url: canonical,
+      url,
       title: seoData.title,
       description: seoData.description,
       siteName: "My Compta",
@@ -141,7 +167,7 @@ export function generateStructuredData(lang: "fr" | "en", office?: Office) {
     url: office ? `${baseUrl}/${lang}/office/${office.slug}` : `${baseUrl}/${lang}`,
     logo: `${baseUrl}/logo.png`,
     image: `${baseUrl}/og-image.jpg`,
-    telephone: "+32 02 31 83 402",
+    telephone: "+32 2 318 34 02",
     email: "info@my-compta.be",
     address: {
       "@type": "PostalAddress",

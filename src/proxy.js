@@ -41,8 +41,8 @@ export async function proxy(request) {
   // Logique de localisation
   const { pathname } = request.nextUrl;
 
-  // Ne pas rediriger si on accède au sitemap
-  if (pathname === "/sitemap.xml") return;
+  // Ne pas rediriger les fichiers à la racine (robots.txt, sitemap.xml, images...)
+  if (/^\/[^/]+\.[a-z0-9]+$/i.test(pathname)) return;
 
   const pathnameHasLocale = locales.some(
     (locale) => pathname.startsWith(`/${locale}/`) || pathname === `/${locale}`

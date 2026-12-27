@@ -1,0 +1,38 @@
+# My Compta
+
+> Cabinet d'expertise comptable et fiscale établi à Laeken (Bruxelles, Belgique) depuis 2020. My Compta accompagne particuliers, indépendants, professions libérales et PME en comptabilité, fiscalité, création d'entreprise et conseil en gestion.
+
+- Adresse : Rue des Genévriers 56, 1020 Bruxelles, Belgique
+- Téléphone : +32 2 318 34 02
+- E-mail : info@my-compta.be
+- Horaires : du lundi au vendredi, de 9h à 17h
+- Numéro d'entreprise : BE0746.708.869
+- Membre de l'ITAA (Institute for Tax Advisors and Accountants), n° 50.63.60.20
+- Site disponible en français et en anglais
+
+## Services
+
+- [Comptabilité](https://my-compta.be/fr/service/accounting): gestion comptable complète pour indépendants, professions libérales et PME
+- [Fiscalité](https://my-compta.be/fr/service/taxation): optimisation fiscale, planification patrimoniale et suivi des obligations pour particuliers et entreprises
+- [Création d'entreprise](https://my-compta.be/fr/service/business-setup): choix de la structure juridique, business plan et démarches administratives
+- [Conseil en gestion](https://my-compta.be/fr/service/consulting): analyse financière, budgets prévisionnels, indicateurs de gestion et aide à la décision
+
+## Le cabinet
+
+- [Accueil](https://my-compta.be/fr): présentation générale
+- [À propos](https://my-compta.be/fr/my-compta): le cabinet et son approche
+- [Contact](https://my-compta.be/fr/contact): coordonnées, horaires et demande de devis gratuit
+
+## English
+
+- [Home](https://my-compta.be/en): general presentation
+- [Accounting](https://my-compta.be/en/service/accounting): bookkeeping for freelancers, professionals and SMEs
+- [Taxation](https://my-compta.be/en/service/taxation): tax advice for individuals and businesses
+- [Business setup](https://my-compta.be/en/service/business-setup): support with starting a business
+- [Consulting](https://my-compta.be/en/service/consulting): management and financial advice
+- [Contact](https://my-compta.be/en/contact): contact details and quote requests
+
+## Optional
+
+- [Mentions légales](https://my-compta.be/fr/mentions-legales)
+- [Politique de confidentialité](https://my-compta.be/fr/politique-de-confidentialite)

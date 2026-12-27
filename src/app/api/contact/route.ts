@@ -69,7 +69,7 @@ export async function POST(request: Request) {
         contactInfo: {
           website: "https://my-compta.be",
           email: "info@my-compta.be",
-          phone: "028 96 89 11",
+          phone: "+32 2 318 34 02",
           address: "Rue des Genévriers 56, 1020 Bruxelles",
         },
         content: content,
